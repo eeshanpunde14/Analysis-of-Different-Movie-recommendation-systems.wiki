@@ -45,6 +45,7 @@ In our Matrix, we see that over 32,000 words are used to describe over 10000 mov
 (Here, I have considered the top 10,000 movies because I do not have the processing power required for the complete Dataset).
 
 We will use the cosine similarity to calculate a numeric quantity that denotes the similarity between two movies. We use the cosine similarity score to calculate the same.
+
 ![image](https://user-images.githubusercontent.com/88557375/205954208-fc4e1d9a-1b9d-428c-b8e3-77e45071bdb1.png)
  
 Since we have used the TF-IDF vectorizer, calculating the dot product will directly give us the cosine similarity score. Therefore, since it is faster, we will use sklearn's linear_kernel() instead of cosine_similarities().
@@ -58,6 +59,7 @@ We are now in an excellent position to define our recommendation function. These
 * Sort the list above of tuples based on the similarity scores, that is, the second element.
 * Get the top 10 elements of this list. Ignore the first element as it refers to self (the movie most similar to a particular movie is the movie itself).
 * Return the titles corresponding to the indices of the top elements.
+
 ![image](https://user-images.githubusercontent.com/88557375/205954818-5f255ccb-7a5c-4261-91e8-10a0ed310016.png)
 
 
