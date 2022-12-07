@@ -62,15 +62,14 @@ We are now in an excellent position to define our recommendation function. These
 
 ![image](https://user-images.githubusercontent.com/88557375/205954818-5f255ccb-7a5c-4261-91e8-10a0ed310016.png)
 
-
-
-
- 
-
-
-
 ## 3. Collaborative Filtering- 
 This system matches persons with similar interests and provides recommendations based on this matching. Collaborative filters do not require item metadata like their content-based counterparts.
 
+![image](https://user-images.githubusercontent.com/88557375/206236614-9c88fe38-9597-49db-b41e-4be8e7a17b21.png)
+
+Based on the plot produced by the Plotly code, we can see that the points representing the 33,000 movies seem to follow a two-dimensional normal distribution. We can explain this distribution with the following theories about the movies in the dataset:
+
+Some movies may be generally popular among a wide range of audiences and thus correspond to points in the center of this scatterplot.
+Other movies may fall into particular genres, such as vampire novels, mystery novels, and romance, that are popular among specific audiences. These movies may correspond to points away from the center of the plot.
 
 
